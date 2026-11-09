@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 import { supabase } from "@/lib/supabase";
-
+export const revalidate = 3600;
 const baseUrl = "https://liberia-history-liberia.vercel.app";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
